@@ -6,7 +6,7 @@ I'm an Artificial Intelligence student passionate about building intelligent sys
 * 💻 **Currently focusing on:** Artificial Intelligence & Python Full Stack Development
 * 🌱 **Currently learning:** Advanced machine learning algorithms and full-stack frameworks
 * 💬 **Ask me about:** Python, AI concepts, and building dynamic web applications
-* 📫 **How to reach me:** [Add your LinkedIn profile or email link here]
+* 📫 **How to reach me:** [www.linkedin.com/in/yash-bharti-293452333]
 
 **🛠️ Tech Stack**
 <p align="left">
